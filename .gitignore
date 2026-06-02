@@ -1,0 +1,8 @@
+target/
+data/
+work/classes/
+work/
+*.class
+.DS_Store
+.idea/
+.vscode/
